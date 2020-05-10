@@ -2,7 +2,7 @@
 
 Здесь можно будет найти информацию о:
 * [Команде разработки](https://github.com/bambookchos/TeamWork/wiki/Команда-разработки)
-* [Регламенты кодирования](https://github.com/bambookchos/TeamWork/wiki/Регламенты-кодирования)
+* [Регламентах кодирования](https://github.com/bambookchos/TeamWork/wiki/Регламенты-кодирования)
 * [Техническом задании проекта](https://github.com/bambookchos/TeamWork/wiki/Техническое-задание)
 * [Рисках](https://github.com/bambookchos/TeamWork/wiki/Планирование-рисков)
 * [Принципах работы сервиса](https://github.com/bambookchos/TeamWork/wiki/Принцип-работы-сервиса)
